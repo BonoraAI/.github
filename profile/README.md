@@ -8,7 +8,7 @@ Conheça os produtos de IA da Bonora, veja como desenvolvemos projetos sob medid
 
 ### Produtos
 
-**[PaperMarketing](https://papermarketing.cloud/)** · Marketing · piloto por convite
+**[PaperMarketing](https://papermarketing.cloud/)** · Marketing · piloto por convite<br>
 Organize o trabalho de marketing com agentes de IA, tarefas e etapas de aprovação pela equipe.
 
 ### Projetos sob medida
